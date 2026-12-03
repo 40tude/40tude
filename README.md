@@ -1,24 +1,14 @@
+<!--
+03/12/2026
+* I realize I cannot use github-readme-stats.vercel.app
+* One solution is based one a script (`scripts/generate_stats.py`) and a workflows (`.github/workflows/update-stats.yml`)
+* Run the script on demand: Actions → Update GitHub stats card → Run workflow
+* The workflow runs every day at 03:17 UTC and commits the new card only when a number has changed.
+* GitHub turns off scheduled workflows in a repo that has had no activity for 60 days. If the card stops updating, re-enable the workflow in the Actions tab.
+* The script can only see public activity, so the numbers will be a bit lower than your real totals if you have private contributions.
+-->
+
 ## Stats
-![Philippe's GitHub stats](https://github-readme-stats.vercel.app/api?username=40tude&show_icons=true&theme=tokyonight)
+![Philippe's GitHub stats](./assets/github-stats.svg)
 
 
-<!--
-## Programming languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=40tude&layout=compact&theme=tokyonight)
--->
-
-
-<!--
-**40tude/40tude** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning Rust
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
